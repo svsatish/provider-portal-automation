@@ -1,0 +1,30 @@
+# Java/Maven
+/target/
+/logs/
+*.log
+*.class
+*.iml
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Allure
+allure-results/
+allure-report/
+
+# Misc
+*.swp
+*.swo
+
+# Local config
+*.local.properties
